@@ -5,7 +5,7 @@ window.CFG = {
   fullPrice: "9,90",        // prezzo pieno (barrato)
   price: "2",               // prezzo con il codice
   videoId: "",              // ID del video di 3 minuti su YouTube (es. dQw4w9WgXcQ). Vuoto = segnaposto
-  callUrl: "",              // link per fissare la chiamata (Calendly, Cal.com, WhatsApp...). Vuoto = scrive via email
+  callUrl: "https://calendly.com/simonemallamo/level-up-zoom",              // link per fissare la chiamata (Calendly, Cal.com, WhatsApp...). Vuoto = scrive via email
   whatsapp: "",             // numero WhatsApp con prefisso e senza + né spazi (es. 34600123456). Vuoto = il pulsante resta nascosto
   support: "mallamo.simone@gmail.com",
   // Recensioni REALI di chi ha fatto il percorso. Se la lista è vuota la sezione resta nascosta.
