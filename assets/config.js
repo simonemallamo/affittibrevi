@@ -1,6 +1,6 @@
 // ====== UNICO FILE DA MODIFICARE: link, prezzi, video, chiamata, email ======
 window.CFG = {
-  guideLink: "https://buy.stripe.com/14AeVddJO0Kg9vL7erfIs03", // Payment Link della guida
+  guideLink: "https://buy.stripe.com/28EcN5fRWcsY4brdCPfIs04", // Payment Link della guida (solo affittibrevi: dopo il pagamento porta a grazie.html con Calendly)
   guideCode: "GUIDA80",     // codice promo applicato in automatico
   fullPrice: "9,90",        // prezzo pieno (barrato)
   price: "2",               // prezzo con il codice
